@@ -191,7 +191,7 @@ You can also use custom HEX values if needed.
   git commit -m "Remove site folder"
   git push
   ```
-
+- **Cannot find module** → installing mkdocs via Homebrew results in many dependency errors. Install via pip instead.
 ---
 
 ## **7. Future Enhancements (Optional)**
